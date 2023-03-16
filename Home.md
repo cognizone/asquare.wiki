@@ -4,4 +4,6 @@ Welcome to the asquare wiki!
 
 ### module `access`
 
+* deleted `zone.cogni.asquare.access.shacl.Shacl`
+  * use `org.apache.jena.shacl.vocabulary.SHACLM`
 
